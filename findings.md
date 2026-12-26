@@ -1326,7 +1326,7 @@ build 前必須先停 dev server。
 **教訓**：部署驗證不可信文件記載的網域，應以 GitHub deployment statuses（`gh api repos/<owner>/<repo>/deployments`）的 state / environment_url + 頁面實際標記實測為準。
 
 ### Vercel 團隊 *.vercel.app 網址 302 轉址到 SSO
-**問題**：Vercel 團隊網址 `*-0908869905s-projects.vercel.app` 從外部開啟時 302 轉址到 Vercel SSO 登入頁，無法直接驗證部署內容。
+**問題**：Vercel 團隊網址 `*-[team].vercel.app` 從外部開啟時 302 轉址到 Vercel SSO 登入頁，無法直接驗證部署內容。
 
 **原因**：該部署開啟了 Deployment Protection（Vercel Authentication / SSO），team-scoped 網址受保護。
 

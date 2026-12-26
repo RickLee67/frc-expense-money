@@ -50,4 +50,4 @@ npm run dev
 
 ## 相關專案
 
-同一個賽場長出來的一整套系統：[科展・電腦視覺計分](https://github.com/0908869905/scoring-analyzer) ・ [影像標註平台](https://github.com/0908869905/frc-train-review) ・ [偵察 App](https://github.com/0908869905/frc-scouting-pass) ・ [偵察掃描與 OPR](https://github.com/0908869905/frc-scout-scanner) ・ [台灣手語影音辭典](https://github.com/0908869905/tsl-sign-dictionary) ・ [園遊會點餐系統](https://github.com/0908869905/ordering-system)
+同一個賽場長出來的一整套系統：[科展・電腦視覺計分](https://github.com/RickLee67/scoring-analyzer) ・ [影像標註平台](https://github.com/RickLee67/frc-train-review) ・ [偵察 App](https://github.com/RickLee67/frc-scouting-pass) ・ [偵察掃描與 OPR](https://github.com/RickLee67/frc-scout-scanner) ・ [台灣手語影音辭典](https://github.com/RickLee67/tsl-sign-dictionary) ・ [園遊會點餐系統](https://github.com/RickLee67/ordering-system)

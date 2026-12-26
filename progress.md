@@ -1222,7 +1222,7 @@
 - Production = 和紙と墨（main @ `d8d8a08`）
 - 分支：`redesign/ui-v2`（= main 前一步）、`redesign/jp-minimal`（可刪）皆已推送
 - DB 備份：`backups/2026-07-03_222735/`（14 model 270 筆 + `restore-db.ts`）
-- Vercel 團隊網址 `*-0908869905s-projects.vercel.app` 開啟 Deployment Protection（SSO），外部無法直接存取——驗證部署改用 `gh api repos/0908869905/Money/deployments` 查 GitHub deployment statuses
+- Vercel 團隊網址 `*-[team].vercel.app` 開啟 Deployment Protection（SSO），外部無法直接存取——驗證部署改用 `gh api repos/RickLee67/frc-expense-money/deployments` 查 GitHub deployment statuses
 - 待辦（既有問題，見 `docs/redesign/REDESIGN_SUMMARY.md` §7）：MANAGER 死碼分支、customType 被後端丟棄、`/dashboard/stats` 孤兒路由、訊息機制不一致、部分 Modal 未用 createPortal、useAutoSave 未接、登入 hydration 前送出會把帳密放進 URL query
 
 ### 5-Question Reboot Check
